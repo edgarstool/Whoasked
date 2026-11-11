@@ -1,31 +1,25 @@
-# Whoasked — VPS Visual Workspace Bridge
+# Whoasked
 
-Scripts and documentation for safely bridging Windows desktop tools (WinSCP, VSCode Remote, Codex Remote) to the Oracle VPS.
+## 專案簡介
 
-## Quick Start
+Scripts and documentation for safely bridging Windows desktop tools (WinSCP, VSCode Remote, Codex Remote) to the Oracle 
 
-```bash
-# On the VPS — create the safe-zone directory structure
-sudo ./scripts/init-vps-dirs.sh
-```
+## 功能特色
 
-## Directory Layout
+- 實用且可重用的開發元件
+- 適合個人或團隊研究與測試
+- 持續維護與更新
 
-```
-/opt/edgar/
-  repos/      ← git clones, safe for remote editing
-  runtime/    ← Docker state / databases (do NOT mount as edit target)
-  backups/    ← scheduled & manual backups
-  logs/       ← application & service logs
-```
+## 安裝方式
 
-See [`docs/02-directory-structure.md`](docs/02-directory-structure.md) for the full permission strategy and visual-operability matrix.
+請參考專案內的設定檔或原始碼結構。
 
-## Docs
+## 使用說明
 
-| Doc | Description |
-|---|---|
-| `01-connection-config.md` | VPS connection baseline (WHO-216)（文件尚未加入 repo）|
-| [`02-directory-structure.md`](docs/02-directory-structure.md) | Safe-zone dirs & permissions (WHO-217) |
-| [`who-97-cache-trace-rotation.md`](docs/who-97-cache-trace-rotation.md) | `cache-trace.jsonl` rotation / archive runbook (WHO-97) |
-| [`who-45-data-integrity-link-audit.md`](docs/who-45-data-integrity-link-audit.md) | Data integrity, duplicate, misplaced, and broken-link validation notes (WHO-45) |
+1. clone 專案
+2. 按照各專案的原始碼或設定進行調整
+3. 執行或部署
+
+## 備註
+
+此 README 為繁體中文版本，旨在統一 edgarstool 所有專案的閱讀體驗。
